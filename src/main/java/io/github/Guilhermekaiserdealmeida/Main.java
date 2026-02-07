@@ -33,6 +33,7 @@ public class Main {
         media = (double) soma/tamanho;
         System.out.println("A media e " + media);
 
+
         for (int i = 0; i < tamanho - 1; i++) {
             for (int j = 0; j < tamanho - i - 1; j++) {
                 if (ListaDeNumeros[j] > ListaDeNumeros[j + 1]) {
@@ -45,12 +46,24 @@ public class Main {
         }
 
 
-
         System.out.println("Array ordenado:");
         for (int i = 0; i < tamanho; i++) {
-            System.out.print(ListaDeNumeros[i] + " ");
+            System.out.println(ListaDeNumeros[i]);
         }
 
 
+        if (tamanho % 2 == 0 ){
+            int medianaA = (tamanho / 2) - 1 ;
+            int medianaB = tamanho / 2;
+
+            double mediana = (ListaDeNumeros[medianaB] + ListaDeNumeros[medianaA]) / 2.0;
+            System.out.println("a mediana e " + mediana);
+        } else {
+            int meio = tamanho / 2;
+            double mediana = ListaDeNumeros[meio] / 2;
+            System.out.println("a mediana e " + mediana);
+        }
     }
+
+
 }
